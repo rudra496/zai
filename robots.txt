@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rudra496.github.io/zai/sitemap.xml
+Sitemap: https://rudrasarker.is-a.dev/zai/sitemap.xml
